@@ -1,0 +1,9 @@
+{
+  "name": "@elnemer/secfin-ts-hkdf-key-splitter",
+  "version": "1.0.0",
+  "description": "Derives domain-separated encryption and MAC subkeys from a master secret via HKDF.",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}
